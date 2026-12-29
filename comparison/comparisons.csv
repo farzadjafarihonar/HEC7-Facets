@@ -1,0 +1,101 @@
+source,entry,method,canonical_hash,left_terms,right_terms,left_weight,right_weight,max_coefficient,R02,R03,R04
+#797,T44,full vector,c393ba52189d8d26fd569cb4,7,8,7,8,1,different,different,different
+#797,T318,full vector,9ddd680d56094cd8f9c11c35,8,9,8,9,1,different,different,different
+#797,T319,full vector,249b8e0c06219c866c7551d4,8,9,8,9,1,different,different,different
+#797,T385,full vector,5092e9b33ba11e97a9f66e67,8,9,8,9,1,different,different,different
+#797,T386,full vector,6b4db6499d636ace0465c501,8,9,8,9,1,different,different,different
+#797,T33,full vector,2c2c57e46e3934c8f2a98a9b,9,10,9,10,1,different,different,different
+#797,T40,full vector,19f61c64e1bbdf4107cc5a98,8,10,9,10,2,different,different,different
+#797,E4257,full vector,b081b2fbd4f5a90c0f187c41,9,10,9,10,1,different,different,different
+#1253,split1,full vector,9ddd680d56094cd8f9c11c35,8,9,8,9,1,different,different,different
+#1253,split2,full vector,c393ba52189d8d26fd569cb4,7,8,7,8,1,different,different,different
+#1253,split3,full vector,249b8e0c06219c866c7551d4,8,9,8,9,1,different,different,different
+#1253,split4,full vector,19f61c64e1bbdf4107cc5a98,8,10,9,10,2,different,different,different
+#1253,split5,full vector,2c2c57e46e3934c8f2a98a9b,9,10,9,10,1,different,different,different
+#7744,f2,full vector,85569e27314282f9eb0bf58c,9,11,9,11,1,different,different,different
+#7744,f3,full vector,cf13211382cf464a6f957253,9,11,9,11,1,different,different,different
+#7744,f4,full vector,e6816cc12bdb84c833ea79a9,9,12,10,12,2,different,different,different
+#7744,f5,full vector,c8c7ac69974636edf083e55e,10,11,10,11,1,different,different,different
+#7744,f6,full vector,b02da00af46323b478701020,10,11,10,11,1,different,different,different
+#7744,f7,full vector,eab517ac1b92be2005ed41b9,10,11,10,11,1,different,different,different
+#7744,f8,full vector,5eac380f47b54302482598a5,10,11,10,11,1,different,different,different
+Stapleton,NEW7_1,full vector,c393ba52189d8d26fd569cb4,7,8,7,8,1,different,different,different
+Stapleton,NEW7_2,full vector,9ddd680d56094cd8f9c11c35,8,9,8,9,1,different,different,different
+Stapleton,NEW7_3,full vector,6b4db6499d636ace0465c501,8,9,8,9,1,different,different,different
+Stapleton,NEW7_4,full vector,a076846821379552bd3c3592,9,11,10,11,2,different,different,different
+Stapleton,NEW7_5,full vector,337a439133d3bcd5ea018396,11,13,12,13,2,different,different,different
+Stapleton,NEW7_6,full vector,026e71465a9867e634020f71,11,13,12,14,2,different,different,different
+Stapleton,NEW7_7,full vector,8b447ee2aee35e56ff18ff98,11,12,12,14,2,different,different,different
+Stapleton,NEW7_8,full vector,f449a1fa524553ace35bb6ce,12,14,13,15,2,different,different,different
+Stapleton,NEW7_9,full vector,e48103d8e7a225aa66d9efdb,12,16,20,22,3,different,different,different
+Hippelainen,B7*,full vector,82af47458796d6d37b4aa704,8,7,21,20,14,different,different,different
+Hippelainen,B7,full vector,98b8201aecda1c60ec33fb2b,8,8,22,22,15,different,different,different
+Hippelainen,E0,full vector,fdda5b6622a2705c3343278c,14,16,49,83,8,different,different,different
+Hippelainen,F7,full vector,42150e45adfc1916d23ef078,20,24,39,54,4,different,different,different
+Hippelainen,X7,full vector,a3cd07b3d9577c8a3f32c4da,18,33,102,138,7,different,different,different
+Hippelainen,V7,full vector,8ec184381dc99183b6c7a2b5,20,26,35,48,4,different,different,different
+Hippelainen,V7',full vector,6c1e647de5646d1f3acaf439,20,23,32,44,4,different,different,different
+Hippelainen,P7,full vector,4b5067eb8f8cd5e1a48e6441,18,35,60,80,4,different,different,different
+Hippelainen,D0,full vector,aa10c15959a67dc0760d2c79,8,4,16,4,3,different,different,different
+Hippelainen,Z7,full vector,f1b1b7baacce3d4af9e0e1ab,8,7,28,7,4,different,different,different
+Hippelainen,mu0,full vector,75e6d33e1678edd8fc84ffbd,3,4,3,4,1,different,different,different
+Hippelainen,mu1,full vector,17994034fb7b53b90947f354,3,4,3,4,1,different,different,different
+Hippelainen,mu2,full vector,abe1cd0bcad4a79a9475a8ad,9,10,9,12,3,different,different,different
+Hippelainen,mu3,full vector,aebf4dd0f4348a98301fcd6b,6,7,9,12,3,different,different,different
+Hippelainen,mu4,full vector,6b421ccde6141f14531a9b48,9,9,9,12,2,different,different,different
+Hippelainen,mu5,full vector,4de03b27fa8595cccdf121a4,7,12,9,12,3,different,different,different
+Hippelainen,E1,full vector,27031c4baf2598474a1f3e0d,14,16,43,75,8,different,different,different
+Hippelainen,E2,full vector,6f307aba5075bcc43ebc206d,15,19,45,75,8,different,different,different
+Hippelainen,E3,full vector,3d7a1c9719eb3e3035ba0638,15,25,42,69,7,different,different,different
+Hippelainen,E4,full vector,cc5847cc3e399570c541764a,15,24,42,66,7,different,different,different
+Hippelainen,E5,full vector,4b429b526a3b29c81aaea1a8,18,33,48,66,4,different,different,different
+Hippelainen,Y7,full vector,b7304fd33a68ee9e0464d4a0,21,27,66,93,8,different,different,different
+Hippelainen,(V7'+P7)/2,full vector,7017f174e22854a80c6fff57,19,33,44,60,3,different,different,different
+Survey,"Czech, Wang, eq. (2.1)",full vector,9d183f84f8a1f3abd53bd108,15,16,15,16,1,different,different,different
+Survey,"Czech, Wang, eq. (3.3)",full vector,9d183f84f8a1f3abd53bd108,15,16,15,16,1,different,different,different
+Survey,"Akers, Hernandez-Cuenca, Rath, eq. (1.5)",full vector,8b77276830106c508e2a931f,3,4,3,4,1,different,different,different
+Survey,"Bao, Naskar, eq. (A.11)",full vector,7fea8541f0682650e69d14e6,7,8,7,8,1,different,different,different
+Survey,"Bao, Naskar, eq. (A.12)",full vector,9d183f84f8a1f3abd53bd108,15,16,15,16,1,different,different,different
+Survey,"Bao, Furuya, Naskar, eq. (3.2)",full vector,47ccc429bf932378c872281a,8,9,8,9,1,different,different,different
+Survey,"Chou, Lao, Yang, eq. (5.15)",full vector,9d183f84f8a1f3abd53bd108,15,16,15,16,1,different,different,different
+Survey,"Toric (1,7)",full vector,7fea8541f0682650e69d14e6,7,8,7,8,1,different,different,different
+Survey,"Toric (3,5)",full vector,9d183f84f8a1f3abd53bd108,15,16,15,16,1,different,different,different
+Survey,"Toric (5,3)",full vector,9d183f84f8a1f3abd53bd108,15,16,15,16,1,different,different,different
+Survey,"Toric (7,1)",full vector,7fea8541f0682650e69d14e6,7,8,7,8,1,different,different,different
+Survey,Projective plane m=4,full vector,b92afbd1a83c072d4e0b31cf,13,16,15,16,3,different,different,different
+Survey,"Cyclic (n,k,l)=(7,0,1)",full vector,2bb4bae6a8296041cb25454f,7,1,7,1,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,0,2)",full vector,327bde83cf08de9e93baa371,7,1,7,1,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,0,3)",full vector,36cf17a83651f341c95d0016,7,1,7,1,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,0,4)",full vector,68fed4f6fa7e0fd752dd5165,7,1,7,1,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,0,5)",full vector,4ef6530c88aea69eb49ea33e,7,1,7,1,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,0,6)",full vector,d6b806e8053f8894d89eef49,7,1,7,1,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,1,1)",full vector,49bee4d728640ba3a419332c,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,1,2)",full vector,61c0ebb188afa52aa489bdd4,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,1,3)",full vector,60699d4d87ed41c3ac8a996a,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,1,4)",full vector,827c0827ad47e8cac39fe83d,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,1,5)",full vector,5f4a0fd3f4edd4b8c8b45171,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,2,1)",full vector,db9a3a60e11a1905957dabae,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,2,2)",full vector,50f1442ab71515b86406cf12,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,2,3)",full vector,64287bf0ec0f29a4fb16628b,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(7,3,1)",full vector,7fea8541f0682650e69d14e6,7,8,7,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,0,1)",full vector,4898ca60820794eb8e62a663,8,0,8,0,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,0,2)",full vector,9cdf05ce0ff39f9c27b96294,8,0,8,0,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,0,3)",full vector,c852c62d8ebc2e0b917c9e7a,8,0,8,0,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,0,4)",full vector,a7247bebc264c99a70f4b0ff,4,0,4,0,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,0,5)",full vector,c852c62d8ebc2e0b917c9e7a,8,0,8,0,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,0,6)",full vector,9cdf05ce0ff39f9c27b96294,8,0,8,0,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,0,7)",full vector,4898ca60820794eb8e62a663,8,0,8,0,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,1,1)",full vector,2c57cff31b919ae88e5d2b03,8,8,8,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,1,2)",full vector,6907e2ffc095b9a0242bc150,8,8,8,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,1,3)",full vector,e05f2fd00b2247a126594f80,4,8,8,8,2,different,different,different
+Survey,"Cyclic (n,k,l)=(8,1,4)",full vector,6907e2ffc095b9a0242bc150,8,8,8,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,1,5)",full vector,2c57cff31b919ae88e5d2b03,8,8,8,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,2,1)",full vector,a6053e2d6896f71eed93c82c,8,8,8,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,2,2)",full vector,3a8761c99db3c37f2157f2c1,4,8,8,8,2,different,different,different
+Survey,"Cyclic (n,k,l)=(8,2,3)",full vector,a6053e2d6896f71eed93c82c,8,8,8,8,1,different,different,different
+Survey,"Cyclic (n,k,l)=(8,3,1)",full vector,c2adaee5ffb1efaa952e38c9,4,8,8,8,2,different,different,different
+Petkov,"Eq. (1), Q2 = Q3 at N=7",full vector,ccb766507ea60502a4bda348,11,13,12,15,2,different,different,different
+Dayawansa,"F7, page 4",full vector,3bdb46c2dfa205efc2382364,12,15,18,21,3,different,different,different
+Dayawansa,"K(2,3) + F7, Eq. (12)",full vector,c393ba52189d8d26fd569cb4,7,8,7,8,1,different,different,different
+DannyExperiments,V7' facet paper,full vector,6c1e647de5646d1f3acaf439,20,23,32,44,4,different,different,different
+Dayawansa,"K(2,4), two and three ladders at N=7",full vector,ccb766507ea60502a4bda348,11,13,12,15,2,different,different,different

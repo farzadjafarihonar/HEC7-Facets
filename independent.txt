@@ -1,0 +1,11 @@
+Ambient rank 127 modulo 1009 using the 127 even unit stars.
+R02  PASS   boundary 8/8   cube edges 11264/11264   tight stars 126/126   rank 126 mod 1009
+  Omit S(E): det = 405 * 2^138, residue 964
+  Pair-distance spectrum {2: 1, 4: 2, 5: 4, 6: 7, 7: 10, 8: 3, 9: 1}
+R03  PASS   boundary 8/8   cube edges 11264/11264   tight stars 126/126   rank 126 mod 1009
+  Omit S(G): det = 729 * 2^141, residue 361
+  Pair-distance spectrum {2: 1, 4: 3, 5: 3, 6: 11, 7: 4, 8: 6}
+R04  PASS   boundary 8/8   cube edges 11264/11264   tight stars 126/126   rank 126 mod 1009
+  Omit S(A): det = 19683 * 2^140, residue 333
+  Pair-distance spectrum {2: 1, 4: 3, 5: 5, 6: 8, 7: 6, 8: 4, 9: 1}
+Three distinct genuine facet orbits. Literature comparisons are separate.

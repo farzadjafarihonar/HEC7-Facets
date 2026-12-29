@@ -1,0 +1,9 @@
+Positive control passed. R02 recovered after swapping A and O and scaling by 3.
+40,320 permutations tested. 100 comparison records.
+100 coefficient vectors in 75 distinct orbits.
+75 distinct comparison identifiers in total.
+Reference identifiers verified against supplied vectors: 32
+R02 3b85b9b7178f30eab567fc30 no match (stabilizer order 1, orbit size 40320)
+R03 46d87518679356270eef9937 no match (stabilizer order 1, orbit size 40320)
+R04 5e2dbdfd52ac80bbb16fc7c2 no match (stabilizer order 1, orbit size 40320)
+All 100 rows agree with comparisons.csv.
